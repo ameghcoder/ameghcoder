@@ -1,83 +1,145 @@
+
 <div align="center">
 
-# **AI Systems · Full-Stack**
+# Yashraj Yadav
 
-Building production systems, not demos.
+**Backend Engineer · Applied AI Engineer**
 
-[Portfolio](https://yrj.fysk.dev) · [LinkedIn](https://linkedin.com/in/yrjdeveloper) · [X](https://x.com/yrjdev) · [Email](mailto:mintuser65@gmail.com)
+Building reliable backend systems, retrieval pipelines, and AI-powered applications.
+
+**Open to full-time Backend Engineering and Applied AI Engineering roles.**
+
+[Portfolio](https://yrjdev.vercel.app) · [LinkedIn](https://linkedin.com/in/yrjdeveloper) · [Email](mailto:mintuser65@gmail.com)
 
 </div>
 
 ---
 
-## Work
+## About Me
+
+Software engineer with 3+ years of experience building, deploying, and operating web applications.
+
+My work focuses on backend architecture, database performance, asynchronous processing, system reliability, and applied AI.
+
+I'm currently deepening my understanding of database internals, distributed systems, and information retrieval through source-code exploration and practical experiments.
+
+I'm looking to join an engineering team where I can solve meaningful technical problems, contribute to existing systems, and grow alongside experienced engineers.
+
+## Selected Engineering Work
+
+### [BillingRelay](https://github.com/ameghcoder/billingrelay)
+
+**Fault-tolerant billing infrastructure**
+
+An open-source billing layer between PayPal and application backends, built and tested using PayPal Sandbox.
+
+- Idempotent payment processing, webhook verification, and transactional outbox.
+- Append-only credit ledger with atomic consumption tested under 50 concurrent requests.
+- Failure recovery tested against worker crashes, duplicate events, and unknown payment outcomes.
+- One-way synchronization between independent PostgreSQL databases.
+- AI-assisted configuration and incident investigation with human approvals and restricted MCP tools.
+
+`TypeScript` `PostgreSQL` `PayPal API` `Docker` `MCP`
+
+---
+
+### [PixEarn](https://yrjdev.vercel.app/projects/pixearn)  *(Closed)*
+
+**Creator marketplace | Operated until August 2026**
+
+Designed, built, and operated a creator marketplace with:
+
+- 2,200+ creators and 15,000+ monthly active users.
+- 2.5M+ monthly API requests and 1.2M+ monthly database queries.
+- Approximately $38/month in infrastructure costs.
+- Production database optimization involving a 5.9M-row table, partial indexes, query predicates, and retry management.
+
+`TypeScript` `Node.js` `PostgreSQL` `Next.js` `Railway`
+
+---
 
 ### [Solandra](https://solandra.io)
 
-> AI support infrastructure that turns customer conversations and documentation into actionable product intelligence
+**AI customer support and knowledge retrieval platform**
 
-Built around multiple **RAGs** (Tree & Graph based etc.), Solandra combines retrieval, documentation intelligence, conversation analysis, and support workflows to help teams understand not just what customers are asking, but **where their product and documentation are failing them**.
+Built a multi-tenant AI support platform that answers customer questions using website content and documentation.
 
-`TypeScript` `Next.js` `PostgreSQL` `Qdrant` `Redis` `RAG` `AI Agents`
+- Hybrid retrieval combining vector search and PostgreSQL full-text search.
+- Source-grounded answer generation and retrieval confidence gating.
+- Website crawling, document ingestion, and knowledge-gap detection.
+- Retrieval and answer-quality evaluation.
+
+`TypeScript` `Python` `PostgreSQL` `Qdrant` `Redis` `RAG`
 
 ---
 
 ### [QIndex-RAG](https://github.com/ameghcoder/qindex-rag)
 
-> Retrieval architecture that indexes generated questions instead of raw document chunks
+**Question-indexed retrieval experiment**
 
-Cosine similarity **0.71 → 0.94** · **75%+ token reduction** · Independently validated by a Seoul National University research team - [arXiv:2508.09755](https://arxiv.org/abs/2508.09755)
+Explores an alternative retrieval approach by indexing generated questions instead of raw document chunks.
 
-`Python` `Qdrant` `OpenAI` `RAG`
+- Structure-aware document chunking.
+- Question-to-question similarity and source resolution.
+- Confidence-based abstention and investigation of retrieval failure cases.
 
----
-
-### [PixEarn](https://pixearn.com) *(closed)*
-
-> Creator-first image sharing platform - built and operated solo
-
-Reached **19k+ MAU** with 1.2M+ monthly database queries at sub-150ms latency, while running at approximately **$38/month in infrastructure costs** with integrated Razorpay payments.
-
-Closed in 2026 because I hadn't built a sustainable monetization model around the product, despite achieving meaningful usage.
-
-`Next.js` `PostgreSQL` `Node.js` `TypeScript` `Railway`
+`Python` `Qdrant` `OpenAI` `Information Retrieval`
 
 ---
 
-### [CreatorJot](https://creatorjot.vercel.app) *(closed)*
+### [CreatorJot](https://yrjdev.vercel.app/projects/creatorjot) *(Closed)*
 
-> Multi-LLM ETL pipeline for YouTube content transformation
+**Multi-LLM background processing pipeline**
 
-Built a pipeline coordinating **GPT, Claude, and Gemini** through pg-boss queues across a 5-node Railway deployment. Schema v2 preserved 6 fields across regeneration calls to prevent hallucination caused by partial context.
+- Coordinated GPT, Claude, and Gemini through pg-boss job queues across five deployment nodes.
+- Implemented transcript segmentation, structured outputs, and schema-versioned intermediate results.
+- Reduced per-call LLM token usage by approximately 85% through context reuse.
 
-Closed after validating the product with early users and deciding to focus engineering time on **Solandra and AI infrastructure**.
-
-`TypeScript` `pg-boss` `Railway` `OpenAI` `Claude` `Gemini`
+`TypeScript` `PostgreSQL` `pg-boss` `LLM Orchestration`
 
 ---
 
 ## Open Source
 
-|                                                    |                                                                       |
-| -------------------------------------------------- | --------------------------------------------------------------------- |
-| [**Regify**](https://github.com/ameghcoder/regify) | CLI registry generator via ts-morph AST analysis · 100+ npm downloads |
-| [**Fysk**](https://fysk.dev)                       | shadcn-CLI-compatible React component library                         |
-| [**STL**](https://stl-table.vercel.app)            | Framework-agnostic DSL for advanced table composition                 |
+| Project | Description |
+| --- | --- |
+| [STL](https://stl-table.vercel.app) | Framework-agnostic table DSL, parser, and CLI with 14,000+ npm downloads. |
+| [Regify](https://github.com/ameghcoder/regify) | Component registry generator using TypeScript AST analysis and dependency resolution. |
+| [Fysk](https://fysk.dev) | State-aware, shadcn-compatible React component library. |
 
----
+## Technical Stack
 
-## Stack
+| Domain | Technologies |
+| --- | --- |
+| **Languages** | TypeScript, Python, SQL, JavaScript |
+| **Backend** | Node.js, Express.js, FastAPI, pg-boss, REST APIs |
+| **Data** | PostgreSQL, Redis, Qdrant, Supabase |
+| **Applied AI** | RAG, hybrid retrieval, LLM orchestration, evaluation, MCP |
+| **Infrastructure** | Docker, Linux, GitHub Actions, Railway, AWS S3 |
+| **Frontend** | React, Next.js, Tailwind CSS |
 
-|                    |                                                                             |
-| ------------------ | --------------------------------------------------------------------------- |
-| **Languages**      | TypeScript · Python · SQL · JavaScript                                      |
-| **Backend**        | Node.js · Express · PostgreSQL · pg-boss                                    |
-| **Frontend**       | Next.js App Router · React · Tailwind CSS                                   |
-| **AI / ML**        | RAG pipelines · Qdrant · OpenAI · Anthropic APIs · Embeddings · Eval design |
-| **Infrastructure** | Railway · Vercel · Docker · GitHub Actions · AWS S3                         |
+## Current Learning Focus
+
+- PostgreSQL internals and database performance.
+- Concurrency, transactions, and distributed system reliability.
+- Information retrieval and AI system evaluation.
+- Reading and contributing to established open-source codebases.
+
+## Technical Writing
+
+- [I Had the Index. My Query Was Still Timing Out.](https://yrjdev.vercel.app/blog/i-had-the-index-my-postgres-query-was-still-timing-out)
+- [Your RAG System Is Lying to You: Index Questions, Not Chunks.](https://yrjdev.vercel.app/blog/qindex-index-questions-not-chunks)
+
+Read more on my [portfolio](https://yrjdev.vercel.app).
 
 ---
 
 <div align="center">
-  Open to remote AI engineering and full-stack roles.
+
+**Open to Backend Engineer and Applied AI Engineer opportunities.**
+
+Remote · Full-time · Open to relocation
+
+[Portfolio](https://yrjdev.vercel.app) · [LinkedIn](https://linkedin.com/in/yrjdeveloper) · [Get in touch](mailto:mintuser65@gmail.com)
+
 </div>
